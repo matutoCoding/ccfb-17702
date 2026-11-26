@@ -1,0 +1,15 @@
+{
+  "name": "airfield-lighting-visual-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "机场助航灯光视景推演系统 (TypeScript + Babylon.js)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "selftest": "tsx scripts/selftest.ts",
+    "preview": "vite preview --port 5181"
+  }
+}
